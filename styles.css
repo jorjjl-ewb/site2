@@ -1,0 +1,268 @@
+/* style pour tout */
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+/* style du body */
+body{
+    background-color: #d6d6d6;
+}
+/* entete  */
+header{
+    width: 100%;
+    height: 300px;
+    /* background-color: red; */
+    background: url(img/restaurant-5521372_1920.jpg)  no-repeat fixed center/cover;
+}
+.navbar{
+    display: flex;
+    /* background-color: aqua; */
+    backdrop-filter: blur(20px);
+    
+
+    justify-content: flex-end;
+
+}
+li{
+    list-style: none;
+    display: inline-block;
+    margin: 8px;
+    transition: transform .6s ease,background .2s ease-in-out;
+    padding: 5px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+a{
+    color: #222;
+    font-size: 1.2em;
+    text-transform: uppercase;
+}
+/* style au survol des li */
+li:hover{
+    background-color: #ddd;
+    transform: scale(1.1);
+}
+li:active{
+    transform: scale(.9);
+}
+button{
+    display: none;
+}
+main{
+    margin-top:2% ;    
+}
+.contenaire_appro{
+    /* border-top: solid 1px;
+    border-bottom: solid 1px; */
+    background:linear-gradient(to bottom ,#d6d6d6,#bbbbbb);
+    padding: 5px;
+    
+}
+h3{
+    text-decoration: underline;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    text-align: center;
+}
+p{
+    text-align: center;
+}
+.reservation{
+    background-color: #d7d7d7;
+}
+form{
+    position: absolute;
+    margin: 20px;
+    left: 25%;
+    width: 300px;
+    height: 400px;
+    background: #d9d9d9;
+    
+}
+
+
+label{
+    font-size: 1.3em;
+    text-transform: uppercase;
+}
+
+input{
+    width: 350px;
+    border-radius:10px ;
+    height: 25px;
+    margin: 10px;
+    border: none;
+}
+select{
+    background-color: #222;
+    color: #fff2ff;
+    font-size: 1.2em;
+    border-radius:10px ;
+    border: none;
+    text-align: center;
+    width: 250px;
+    height: 40px;
+}
+input[type='submit']{
+    display: inline;
+    width: 200px;
+    cursor: pointer;
+    height: 30px;
+    transition: all .5s ease;
+    background-color: aliceblue;
+    text-transform: uppercase;
+}
+input[type='submit']:hover{
+    background-color: #222;
+    color: #bbbbbb;
+
+}
+input[type='reset']{
+    display: inline;
+    position: relative;
+    top: -12%;
+    left: 175%;
+    cursor: pointer;
+    width: 200px;
+    transition: all .5s ease;
+    text-transform: uppercase;
+}
+input[type='reset']:hover{
+        background-color: #222;
+        color: #d9d9d9;
+    }
+input[type='submit']:active{
+    transform: scale(.8);
+}
+.name{
+    display: inline;
+}
+.prenom{
+    display: inline-block;
+    position: relative;
+    left: 170%;
+    top: -15%;
+    
+}
+@media (max-width:900px) {
+    .navbar{
+        position: absolute;
+        height: 100vh;
+        width: 200px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transform: translateX(-200px);
+        top: -0%;
+        z-index: 2;
+        transition: transform .4s ease-in-out;
+    }
+    .navbar li{
+        width: 90%;
+        text-align: center;
+
+    }
+    .navbar li:active{
+        background-color: #222;
+        color: #ddd;
+    }
+    .burger{
+        display: block;
+        z-index: 10;
+        position: relative;
+        top: 2%;
+        left: 3%;
+        border-radius: 10px;
+        width: 80px;
+        height: 50px;
+        background-color: rgb(240, 234, 234);
+        border:none;
+        cursor: pointer;
+        transition: transform .5s ease-in-out;
+        
+    }
+    .burger:hover{
+        transform: scale(1.1);
+    }
+    .burger:active{
+        transform: scale(.9);
+    }
+    .contenair_ligne{
+        position: absolute;
+        width: 40px;
+        height: 60px;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%,-50%);
+
+    }
+    
+    .ligne{
+        position: relative;
+        width: 40px;
+        height: 4px;
+        background-color: #222;
+        transition: transform .4s ease-in-out,top .4s .4s ease-in-out,
+        opacity .5s ease;
+    }
+    .ligne:nth-child(1){
+        top: 20%;
+    }
+    .ligne:nth-child(2){
+        top: 40%;
+    }
+    .ligne:nth-child(3){
+        top: 60%;
+    }
+    .active .ligne:nth-child(1){
+        top: 40%;
+        transform: rotate(45deg);
+    }
+    .active .ligne:nth-child(2){
+        opacity: 0;
+    }
+    .active .ligne:nth-child(3){
+        top: 40%;
+        transform: rotate(-45deg);
+    }
+    input{
+        height: 30px;
+    }
+    .prenom{
+        left: 0%;
+        top: 2%;
+    }
+    input[type='submit']{
+        position: relative;
+        display: inline;
+        text-transform: uppercase;
+        top: 12%;    
+    }
+    input[type='reset']{
+        position: relative;
+        top: 12%;
+        left: 0%;    
+        width: 200px;
+        text-transform: uppercase;
+        transition: all .5s;
+        cursor: pointer;
+    }
+    input[type='reset']:hover{
+        background-color: #222;
+        color: #d9d9d9;
+    }
+    input[type='reset']:active{
+        transform: scale(.9);
+    }
+}
+@media (max-width:600px) {
+    form{
+        left: 0%;
+    }
+    input{
+        width: 200px;
+    }
+    
+}

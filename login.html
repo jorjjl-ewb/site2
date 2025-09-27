@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link rel="icon" href="img/spartan.jpg">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            
+            display: flex;
+            
+            background: url(img/pexels-mat-brown-150387-1395967.jpg)no-repeat center/cover fixed ;
+            /* place-items: center; */
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+            
+            margin: 0;
+            padding: 0;
+            
+            color: #d4d4d4;
+            position: relative;
+            /* box-sizing: none; */
+        }
+        /* mise en fom du formulaire */
+        form{
+
+            font-size: 105%;
+            
+            width: 450px;
+            
+            border-radius: 20px;
+            backdrop-filter: blur(5px);
+            max-width:90%; 
+            padding: 10px;
+            border: solid 1px ;
+    
+        }
+        /* pour le positionnement du logo */
+        .logn{
+            position: relative;
+            left: 35%;
+        }
+        /* mettre le contenu */
+        .logn::after{
+            content: url(icon/user\ \(2\).png);
+        }
+        /* conection */
+        h2{
+            text-transform: uppercase;
+            text-align: center;
+        }
+        /* positionnemnt des champs input */
+        .info{
+            position: relative;
+            left: 5%;
+        }
+        /* disgn des input proportionnel a l'ecran */
+        input[type='text']{
+            text-align: center;
+            width: 80%;
+            min-width: 200px;
+            background: none;
+            margin: 10px;
+            color: white; 
+            padding: 10px;
+            height: 30px;
+            border: solid 1px rgb(84, 200, 230);
+            /* box-shadow: 0 0 6px rgb(84, 200, 230); */
+            border-radius: 20px;
+            transition: box-shadow .7s ease;
+            overflow: none;
+        }
+        input[type='text']:focus{
+            box-shadow: 4px 0px 25px rgb(84, 200, 230);
+        }
+
+        .forget_pass{
+            font-size: 130%;
+            display: inline-block;
+            margin: 10px;
+        }
+        .forget_pass a{
+            
+            text-decoration: none;
+            margin-left: 60px;
+            color: black;
+            font-size: .5em;
+            text-transform: uppercase;
+        }
+        
+        .chec_con{
+            font-size: .7em;
+            color: black;
+        }
+        /* style du boutton de connection */
+        .btn{
+            position: relative;
+            left: 10%;
+            width:80%;
+            height: 50px;
+            border-radius: 30px;
+            background-color: #d4d4d4;
+            color: #4b4949;
+            font-size: .8em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: all .6s ease;
+        }
+        .btn:hover{
+            background-color: rgba(74, 221, 214, 0.9);
+            border: solid 3px rgb(133, 133, 226);
+        }
+        .inscription{
+            position: relative;
+            top: 10px;
+            left: 70%;
+        }
+        .inscription a{
+            text-decoration: none;
+
+            text-transform: uppercase;
+            color: black;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+
+        /* @media (max-width: 780px) {
+            form{
+            top: 10%;
+            left: 20%;
+            transform: none;
+            
+            }
+            
+        }
+        @media (max-width: 400px) {
+            form{
+                left: 25%;
+                top: 25%;
+                transform: none;
+            }
+            input[type='text']{
+                width: 200px;
+            }
+            .inscription{
+                top: 5px;
+                margin-bottom: 10px;
+                left: 60%;
+            }
+        } */
+    </style>
+</head>
+<body>
+   <form action="" class="login">
+       <div class="logn">
+           
+       </div>
+        <h2>conection</h2>
+        <div class="info">
+            <input type="text" name="" id="" placeholder="USERNAME"><br>
+            <input type="text" name="" id="" placeholder="PASSWORD"><br>
+        </div>
+        <label class="chec_con"><input type="checkbox" name="" id=""> j'accepte les condition d'utilisation</label>
+        <div class="forget_pass">
+            <a href="">mot de passe oublier</a>
+        </div>
+            <br><input type="submit" value="se connecter" class="btn">
+            <div class="inscription">
+                <a href="">s'inscrire</a>
+            </div>
+        </div>
+
+    </form>
+</body>
+</html>
